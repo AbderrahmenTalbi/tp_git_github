@@ -6,6 +6,7 @@ router.get("/", (req, res) => {
     soilMoisture: "45%",
     status: "Optimal",
     humidity: "60%",
+    temperature: "28°C"
   });
 });
 
