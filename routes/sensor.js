@@ -5,6 +5,7 @@ router.get("/", (req, res) => {
   res.json({
     soilMoisture: "45%",
     humidity: "60%",
+    temperature: "28°C"
   });
 });
 
